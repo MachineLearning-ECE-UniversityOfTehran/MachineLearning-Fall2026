@@ -1,6 +1,8 @@
 [Course home](../) · [Undergraduate](../undergraduate/) · [Graduate](../graduate/)
 
-# Quizzes
+<h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/course/quizzes-dark.svg"><img src="../assets/course/quizzes-light.svg" alt="Quiz archive" width="66%"></picture>
+</h1>
 
 | Quiz | Topic or schedule | Material |
 | --- | --- | --- |

@@ -1,6 +1,8 @@
 [Course home](../) · [Course calendars](../docs/calendar/)
 
-# Final project
+<h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/course/project-dark.svg"><img src="../assets/course/project-light.svg" alt="Final project — problem, baselines, and evaluation" width="100%"></picture>
+</h1>
 
 In teams of four, students define a research question, build and evaluate baselines, then test a proposed method and defend the results. Each team works with a TA mentor.
 

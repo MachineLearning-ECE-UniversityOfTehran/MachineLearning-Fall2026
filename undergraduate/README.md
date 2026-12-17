@@ -1,6 +1,8 @@
 [Course home](../) · [Graduate section](../graduate/) · [Course team](../docs/staff.md)
 
-# Introduction to Machine Learning
+<h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/course/undergraduate-dark.svg"><img src="../assets/course/undergraduate-light.svg" alt="Introduction to Machine Learning · Undergraduate · B.Sc." width="76%"></picture>
+</h1>
 
 Undergraduate · B.Sc. · Fall 1405 / 2026
 

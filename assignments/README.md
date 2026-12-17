@@ -1,6 +1,8 @@
 [Course home](../) · [Undergraduate](../undergraduate/) · [Graduate](../graduate/)
 
-# Assignments
+<h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/course/assignments-dark.svg"><img src="../assets/course/assignments-light.svg" alt="Assignment archive" width="66%"></picture>
+</h1>
 
 | Set | Topics | Material |
 | --- | --- | --- |

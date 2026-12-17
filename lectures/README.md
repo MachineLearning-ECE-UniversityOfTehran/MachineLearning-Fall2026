@@ -1,6 +1,8 @@
 [Course home](../) · [Undergraduate](../undergraduate/) · [Graduate](../graduate/) · [Earlier lecture material](archive/)
 
-# Lecture library
+<h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/course/lectures-dark.svg"><img src="../assets/course/lectures-light.svg" alt="Lecture library" width="66%"></picture>
+</h1>
 
 The library combines the Fall 1405 handouts with reusable slides from the Fall 1404 Drive collection and eLearn. The [section calendars](../docs/calendar/) show how the topics are scheduled this term.
 

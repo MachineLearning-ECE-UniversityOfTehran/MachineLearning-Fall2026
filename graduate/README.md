@@ -1,6 +1,8 @@
 [Course home](../) · [Undergraduate section](../undergraduate/) · [Course team](../docs/staff.md)
 
-# Machine Learning
+<h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/course/graduate-dark.svg"><img src="../assets/course/graduate-light.svg" alt="Machine Learning · Graduate · M.Sc." width="76%"></picture>
+</h1>
 
 Graduate · M.Sc. · Fall 1405 / 2026
 
