@@ -1,7 +1,8 @@
-<p align="center"><a href="../"><strong>⚡ Quizzes</strong></a> · <a href="../../">Course Home</a></p>
+[Quizzes](../) · [Course home](../../)
 
-# Quiz 1
+# Quiz 1 · Bayesian classifiers and risk
 
-![Status](https://img.shields.io/badge/status-upcoming-8a6d3b?style=flat-square)
-
-Scope, format, and timing will be announced through official course channels. Approved public material may be archived here after release.
+| Section | Questions | Solutions |
+| --- | --- | --- |
+| Undergraduate | [PDF](undergraduate/ML-Quiz1.pdf) | [PDF](undergraduate/ML-Quiz1-Solutions.pdf) |
+| Graduate | [PDF](graduate/ML-Quiz1.pdf) | [PDF](graduate/ML-Quiz1-Solutions.pdf) |

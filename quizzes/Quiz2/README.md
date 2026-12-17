@@ -1,7 +1,10 @@
-<p align="center"><a href="../"><strong>⚡ Quizzes</strong></a> · <a href="../../">Course Home</a></p>
+[Quizzes](../) · [Course home](../../)
 
-# Quiz 2
+# Quiz 2 · Linear regression
 
-![Status](https://img.shields.io/badge/status-upcoming-8a6d3b?style=flat-square)
+The archive has one worked paper for each section, with the original questions and their solutions together.
 
-Scope, format, and timing will be announced through official course channels. Approved public material may be archived here after release.
+- [Undergraduate worked paper](undergraduate/ML-Quiz2-Worked.pdf)
+- [Graduate worked paper](graduate/ML-Quiz2-Worked.pdf)
+
+Topics include gradient descent, normal equations, projection, and underdetermined systems.

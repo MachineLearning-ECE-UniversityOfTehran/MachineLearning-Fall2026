@@ -1,9 +1,7 @@
-<p align="center"><a href="../"><strong>🏆 Final Project</strong></a> · <a href="../../">Course Home</a></p>
+[Final project](../) · [Course home](../../)
 
-# Phase 3 · Final Delivery
+# Phase 3 · Proposed method and evaluation
 
-![Status](https://img.shields.io/badge/status-coming%20soon-8a6d3b?style=flat-square) ![Phase](https://img.shields.io/badge/project-phase%203-6f42c1?style=flat-square)
+The course descriptions call for a proposed method, evaluation against the baselines, and a final report. The phase also includes an oral evaluation with the team's mentor and a jury presentation.
 
-This page will host the approved **Phase 3** specification and public supporting files.
-
-**Focus:** final deliverables, report quality, reproducibility, conclusions, and oral-defense preparation. Exact requirements and deadline are defined in the official release.
+See the [undergraduate calendar](../../docs/calendar/undergraduate.md), the [graduate calendar](../../docs/calendar/graduate.md), and eLearn for deadlines and session details.

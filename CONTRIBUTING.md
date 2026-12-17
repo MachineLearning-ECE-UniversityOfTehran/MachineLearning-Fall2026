@@ -9,6 +9,7 @@ Public, instructor-approved material such as:
 - lecture slides and public lecture supplements;
 - released assignment statements, starter notebooks, datasets, and helper files;
 - released quiz/exam material when publication is appropriate;
+- solution PDFs and answer-key notebooks already released for the relevant section;
 - final-project phase descriptions and public starter material;
 - TA-session/tutorial resources;
 - approved course description, calendar, and policies.
@@ -70,7 +71,8 @@ Before merging a release PR:
 - [ ] PDFs/notebooks open correctly;
 - [ ] notebooks run from top to bottom when applicable;
 - [ ] datasets/starter files are complete;
-- [ ] no solution, rubric, grade, or student data is present;
+- [ ] any answer key has already been released to the relevant section;
+- [ ] materials contain no private rubric, grade, or student data;
 - [ ] README/navigation links are updated;
 - [ ] eLearn announcement text is ready or already published.
 

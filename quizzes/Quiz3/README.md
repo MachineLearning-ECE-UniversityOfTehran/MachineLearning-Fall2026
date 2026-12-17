@@ -1,7 +1,5 @@
-<p align="center"><a href="../"><strong>⚡ Quizzes</strong></a> · <a href="../../">Course Home</a></p>
+[Quizzes](../) · [Course home](../../)
 
 # Quiz 3
 
-![Status](https://img.shields.io/badge/status-upcoming-8a6d3b?style=flat-square)
-
-Scope, format, and timing will be announced through official course channels. Approved public material may be archived here after release.
+See the [undergraduate calendar](../../docs/calendar/undergraduate.md) or the [graduate calendar](../../docs/calendar/graduate.md) for the planned date. Check eLearn for the current schedule and scope.

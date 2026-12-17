@@ -1,9 +1,8 @@
-<p align="center"><a href="../"><strong>🏆 Final Project</strong></a> · <a href="../../">Course Home</a></p>
+[Final project](../) · [Course home](../../)
 
-# Phase 2 · Development
+# Phase 2 · Related work and baselines
 
-![Status](https://img.shields.io/badge/status-coming%20soon-8a6d3b?style=flat-square) ![Phase](https://img.shields.io/badge/project-phase%202-355c7d?style=flat-square)
+Position the project in previous work, implement baselines, and establish an evaluation procedure that the team can reuse in Phase 3.
 
-This page will host the approved **Phase 2** specification and public supporting files.
-
-**Focus:** data/modeling progress, experimental development, evaluation choices, and the second graded project deliverable. Exact requirements and deadline are defined in the official release.
+- [Undergraduate brief](undergraduate/ML-Project-Phase2.pdf)
+- [Graduate brief](graduate/ML-Project-Phase2.pdf)
