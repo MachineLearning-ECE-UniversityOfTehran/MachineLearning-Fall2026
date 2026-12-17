@@ -1,17 +1,5 @@
-<p align="center"><a href="../"><strong>🧠 Assignments</strong></a> · <a href="../../">Course Home</a></p>
+[Assignments](../) · [Course home](../../)
 
-# HW4 · Assignment 04
+# HW 4 · Neural networks and dimensionality reduction
 
-![Status](https://img.shields.io/badge/status-coming%20soon-8a6d3b?style=flat-square) ![Track](https://img.shields.io/badge/track-theory%20%2B%20programming-1f4e79?style=flat-square)
-
-> **Release page for Homework 4.** The official problem statement, starter notebook, datasets, scope, and deadline will appear here when released.
-
-| Item | Status |
-|---|---|
-| Problem statement | ⏳ Pending release |
-| Starter notebook | ⏳ Pending release |
-| Supporting data | As required |
-| Deadline | Announced with official release |
-
-> [!IMPORTANT]
-> eLearn and the released assignment PDF are authoritative for submission details.
+The calendar groups neural networks, PCA, LDA, and feature selection in this assignment. See the [undergraduate](../../docs/calendar/undergraduate.md) or [graduate schedule](../../docs/calendar/graduate.md) for the planned release.

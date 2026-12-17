@@ -1,7 +1,10 @@
-<p align="center"><a href="../"><strong>🧪 Exams</strong></a> · <a href="../../">Course Home</a></p>
+[Exams](../) · [Course home](../../)
 
-# Midterm Exam
+# Fall 1405 midterm
 
-![Status](https://img.shields.io/badge/status-schedule%20TBA-8a6d3b?style=flat-square) ![Weight](https://img.shields.io/badge/weight-5%20points-1f4e79?style=flat-square)
+| Section | Exam paper | Solutions |
+| --- | --- | --- |
+| Undergraduate | [PDF](undergraduate/ML-Midterm.pdf) | [PDF](undergraduate/ML-Midterm-Solutions.pdf) |
+| Graduate | [PDF](graduate/ML-Midterm.pdf) | [PDF](graduate/ML-Midterm-Solutions.pdf) |
 
-The approved date, coverage, format, room, and permitted materials will be announced through official course channels. Public exam material may be archived here when appropriate.
+The original papers are in Persian and list a duration of 180 minutes.

@@ -1,17 +1,18 @@
-<p align="center"><a href="../"><strong>🧠 Assignments</strong></a> · <a href="../../">Course Home</a></p>
+[Assignments](../) · [Course home](../../)
 
-# HW1 · Assignment 01
+# HW 1 · Bayesian decisions and Naive Bayes
 
-![Status](https://img.shields.io/badge/status-coming%20soon-8a6d3b?style=flat-square) ![Track](https://img.shields.io/badge/track-theory%20%2B%20programming-1f4e79?style=flat-square)
+Both sections
 
-> **Release page for Homework 1.** The official problem statement, starter notebook, datasets, scope, and deadline will appear here when released.
+## Files
 
-| Item | Status |
-|---|---|
-| Problem statement | ⏳ Pending release |
-| Starter notebook | ⏳ Pending release |
-| Supporting data | As required |
-| Deadline | Announced with official release |
+- [Problem set](ML-HW1.pdf)
+- [Written solutions](ML-HW1-Solutions.pdf)
 
-> [!IMPORTANT]
-> eLearn and the released assignment PDF are authoritative for submission details.
+## Programming solutions
+
+- [Problem 1](notebooks/P1-Answer-Key.ipynb)
+- [Problem 2](notebooks/P2-Answer-Key.ipynb)
+- [Problem 3](notebooks/P3-Answer-Key.ipynb)
+
+Some notebooks download public datasets at runtime. See the notebook cells for the dataset sources and dependencies.

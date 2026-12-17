@@ -1,17 +1,8 @@
-<p align="center"><a href="../"><strong>🧠 Assignments</strong></a> · <a href="../../">Course Home</a></p>
+[Assignments](../) · [Course home](../../)
 
-# HW3 · Assignment 03
+# HW 3 · Nonparametric models, trees, ensembles, and SVMs
 
-![Status](https://img.shields.io/badge/status-coming%20soon-8a6d3b?style=flat-square) ![Track](https://img.shields.io/badge/track-theory%20%2B%20programming-1f4e79?style=flat-square)
+- [Undergraduate problem set](undergraduate/ML-HW3.pdf)
+- [Graduate problem set](graduate/ML-HW3.pdf)
 
-> **Release page for Homework 3.** The official problem statement, starter notebook, datasets, scope, and deadline will appear here when released.
-
-| Item | Status |
-|---|---|
-| Problem statement | ⏳ Pending release |
-| Starter notebook | ⏳ Pending release |
-| Supporting data | As required |
-| Deadline | Announced with official release |
-
-> [!IMPORTANT]
-> eLearn and the released assignment PDF are authoritative for submission details.
+Topics include K-nearest neighbors, Parzen windows, decision trees, AdaBoost, and support vector machines.
