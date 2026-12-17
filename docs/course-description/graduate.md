@@ -34,6 +34,6 @@ The [section calendar](../calendar/graduate.md) lists planned lecture topics, as
 
 ## Course team
 
-Babak Nadjar Araabi, Mohammadreza Abolghasemi Dehaqani, and Mostafa Tavassolipour teach the course. Mostafa Kermani Nia is the head TA and coordinates both sections. [Meet the supervisors and teaching assistants](../staff.md).
+Babak Nadjar Araabi, Mohammadreza Abolghasemi Dehaqani, and Mostafa Tavassolipour teach the course. Mostafa Kermani Nia serves as Chief TA. [Meet the supervisors and teaching assistants](../staff.md).
 
 Based on the Fall 1405 graduate course description. See the [undergraduate description](undergraduate.md) for its schedule and course materials.

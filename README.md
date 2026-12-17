@@ -49,13 +49,12 @@
 [Mohammadreza Abolghasemi Dehaqani](https://scholar.google.com/citations?user=HuMGDxIAAAAJ&hl=en) ·
 [Mostafa Tavassolipour](https://scholar.google.com/citations?hl=en&user=oVAT1lYAAAAJ)
 
-**Head TA and course coordinator**<br>
-[Mostafa Kermani Nia](https://github.com/mostafa-kermaninia) coordinated both sections, working with the instructors, supervisors, and TAs on the course calendar, assessments, final project, and public archive.
-
-**Supervisors**<br>
-[Mohammad Amanlou](https://github.com/MohammadAmanlou) ·
-[Amir Naddaf Fahmideh](https://github.com/AmirNaddaf2004) ·
-[Faezeh Mozaffari](https://www.linkedin.com/in/faezeh-mozaffari-7816b6230)
+| Name | Role |
+| --- | --- |
+| [Mostafa Kermani Nia](https://github.com/mostafa-kermaninia) | Chief TA |
+| [Mohammad Amanlou](https://github.com/MohammadAmanlou) | Supervisor |
+| [Amir Naddaf Fahmideh](https://github.com/AmirNaddaf2004) | Supervisor |
+| [Faezeh Mozaffari](https://www.linkedin.com/in/faezeh-mozaffari-7816b6230) | Supervisor |
 
 <details>
 <summary><strong>Teaching assistants</strong></summary>

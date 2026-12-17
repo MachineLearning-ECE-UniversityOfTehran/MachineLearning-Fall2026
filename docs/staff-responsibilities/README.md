@@ -6,7 +6,7 @@ This page records the proposed operational ownership for Fall 1405. It is intend
 
 | Role | Responsibility |
 |---|---|
-| **Mostafa Kermani Nia — Course Coordinator & Supervisor** | Overall course coordination; final operational alignment; GitHub and public course documentation; policy consistency; calendar/release tracking; communication bridge between instructors, supervisors, TAs, and students; final release QA across assignments, quizzes, project, and exams. |
+| **Mostafa Kermani Nia — Chief TA** | Course coordination across both sections and oversight of course-material releases. |
 | **Amir Naddaf Fahmideh — Supervisor** | Primary supervisor for **HW1–HW3 and Quizzes 1–3**; first-half assessment planning; midterm coordination with Mostafa. |
 | **Faezeh Mozaffari — Supervisor** | Primary supervisor for **HW4–HW5 and Quizzes 4–5**; second-half assessment planning; final-exam preparation support. |
 | **Mohammad Amanlou — Supervisor** | **Final Project Supervisor**; scientific reviewer across assignment blocks; project design, phase consistency, rubric/defense planning, and scientific cross-checking. |
@@ -16,12 +16,12 @@ This page records the proposed operational ownership for Fall 1405. It is intend
 | Block | Syllabus | Supervisor | Primary TAs |
 |---|---|---|---|
 | **HW1 / Quiz 1** | Bayesian Classifiers · Risk Minimization · Decision Boundaries · Naive Bayes | Amir Naddaf | **Aida Roshani**, **Yasaman Amou Jafary** |
-| **HW2 / Quiz 2** | MLE · Optimization · Logistic Regression · Linear & Non-Linear Regression | Amir Naddaf | **Mohammad Amin Nosrati**, **Paria Pasehvarz** |
+| **HW2 / Quiz 2** | MLE · Optimization · Logistic Regression · Linear & Non-Linear Regression | Amir Naddaf | **Paria Pasehvarz** |
 | **HW3 / Quiz 3** | Decision Trees · SVM · Kernels · model comparison | Amir Naddaf | **Shahab Sherafat**, **Amirhossein Arefzadeh** |
 | **HW4 / Quiz 4** | Neural Networks · PCA/LDA · Feature Selection | Faezeh Mozaffari | **Hossein Lashgari**, **Mohammadmahdi Yari** |
 | **HW5 / Quiz 5** | Clustering · Mixture Models · Expectation-Maximization (EM) | Faezeh Mozaffari | **Alireza Zamani**, **Hamidreza Talei** |
 
-Each pair owns first-pass question drafting, solution verification, notebook/data sanity checks, and grading preparation for its block. Supervisors approve academic scope; Mohammad Amanlou may provide cross-block scientific review; Mostafa coordinates release timing and final publication.
+The assigned TAs handle question drafting, solution verification, notebook and data checks, and grading preparation for their block. Supervisors approve academic scope, and the Chief TA coordinates release timing.
 
 ## Final Project Team
 
@@ -45,7 +45,7 @@ Responsibilities include:
 - **Course coordination / final packaging:** Mostafa Kermani Nia
 - **Scientific review:** Mohammad Amanlou
 - **Question contributors:** HW1–HW3 teams
-- **Grading pool:** Aida Roshani, Yasaman Amou Jafary, Mohammad Amin Nosrati, Paria Pasehvarz, Shahab Sherafat, Amirhossein Arefzadeh; additional TAs may be added to balance grading load.
+- **Grading pool:** Aida Roshani, Yasaman Amou Jafary, Paria Pasehvarz, Shahab Sherafat, Amirhossein Arefzadeh; additional TAs may be added to balance grading load.
 
 ## Final Exam
 
@@ -65,7 +65,7 @@ TA-session ownership follows the active syllabus block:
 | Period | Primary session owners |
 |---|---|
 | Bayes / Risk / Naive Bayes | Aida Roshani · Yasaman Amou Jafary |
-| MLE / Optimization / Regression | Mohammad Amin Nosrati · Paria Pasehvarz |
+| MLE / Optimization / Regression | Paria Pasehvarz |
 | Trees / SVM | Shahab Sherafat · Amirhossein Arefzadeh |
 | Project clinics | Mohammad Amanlou + Saman Davachi Tousi · Mani Hosseini · Mohammad Erfan Danayi · Amin Aghakasiri |
 | Neural Networks / PCA / Feature Selection | Hossein Lashgari · Mohammadmahdi Yari |
